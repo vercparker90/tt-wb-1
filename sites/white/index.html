@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#050912">
+  <title>Battlespace Retro — sparatutto arcade per Android</title>
+  <meta name="description" content="Battlespace Retro è uno sparatutto arcade a scorrimento in stile 8-bit. Affronta UFO, asteroidi e boss, raccogli potenziamenti e difendi la galassia. Gratis su Google Play.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Battlespace Retro — sparatutto arcade retrò">
+  <meta property="og:description" content="Un dito. Una galassia. Un nuovo record. Scarica Battlespace Retro per Android da Google Play.">
+  <meta property="og:image" content="assets/img/og-cover.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Battlespace Retro — sparatutto arcade spaziale in stile 8-bit">
+  <meta property="og:site_name" content="Battlespace Retro">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Battlespace Retro — sparatutto arcade retrò">
+  <meta name="twitter:description" content="Un dito. Una galassia. Un nuovo record. Per Android 4.1 e versioni successive.">
+  <meta name="twitter:image" content="assets/img/og-cover.jpg">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23070d18'/%3E%3Cpath d='M32 10l5.8 16.2L54 32l-16.2 5.8L32 54l-5.8-16.2L10 32l16.2-5.8z' fill='%2363e6ff'/%3E%3Cpath d='M32 21l3.2 7.8L43 32l-7.8 3.2L32 43l-3.2-7.8L21 32l7.8-3.2z' fill='%23ceff6a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/pixel.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Battlespace Retro — torna alla pagina iniziale">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <rect x="1" y="1" width="38" height="38" rx="12" fill="#0b1524" stroke="#2b4c61"/>
+          <path d="M20 6.8l3.7 9.5L33.2 20l-9.5 3.7L20 33.2l-3.7-9.5L6.8 20l9.5-3.7z" fill="#63e6ff"/>
+          <path d="M20 13.3l2.1 4.6 4.6 2.1-4.6 2.1-2.1 4.6-2.1-4.6-4.6-2.1 4.6-2.1z" fill="#ceff6a"/>
+        </svg>
+        <span class="brand-name">BATTLESPACE <span>RETRO</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="sr-only" data-nav-label>Apri menu</span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+        <span class="nav-toggle-line" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" data-nav aria-label="Navigazione principale">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#game" aria-current="location">Il gioco</a></li>
+          <li><a class="nav-link" href="#features">Caratteristiche</a></li>
+          <li><a class="nav-link" href="#start">Come iniziare</a></li>
+          <li><a class="nav-link" href="#faq">FAQ</a></li>
+        </ul>
+        <a class="button button-primary button-small" href="get.html">Scarica</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Sparatutto arcade · Android</p>
+          <h1 class="hero-title" id="hero-title">
+            <span>BATTLESPACE</span>
+            <span class="hero-title-accent">RETRO</span>
+          </h1>
+          <p class="hero-tagline">Un dito. Una galassia. Un nuovo record.</p>
+          <p class="hero-lede">Pilota la tua astronave tra asteroidi, UFO e ondate nemiche. Un arcade retrò a scorrimento laterale, pensato per partite veloci e punteggi sempre più alti.</p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="get.html">
+              <svg class="play-glyph" viewBox="0 0 20 22" aria-hidden="true" focusable="false">
+                <path d="M2 1.5v19L18.5 11z" fill="currentColor"/>
+              </svg>
+              Scarica su Google Play
+            </a>
+            <a class="button button-ghost" href="#game">Guarda il gioco</a>
+          </div>
+
+          <ul class="hero-meta" aria-label="Caratteristiche principali">
+            <li>Gratis</li>
+            <li>41 MB</li>
+            <li>Android 4.1+</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-orbit">
+            <span class="orbit-ring"></span>
+            <span class="orbit-ring orbit-ring-two"></span>
+            <span class="orbit-ring orbit-ring-three"></span>
+            <span class="planet"></span>
+            <svg class="hero-ship" viewBox="0 0 64 96" focusable="false">
+              <defs>
+                <linearGradient id="ship-body" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#f4f7ff"/>
+                  <stop offset="0.55" stop-color="#a6efff"/>
+                  <stop offset="1" stop-color="#ceff6a"/>
+                </linearGradient>
+              </defs>
+              <path d="M32 3L58 72l-18-10v23H24V62L6 72z" fill="url(#ship-body)" stroke="#eaffc7" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M32 19l10 37-10-4-10 4z" fill="#071321" opacity="0.82"/>
+              <circle cx="32" cy="43" r="3.2" fill="#63e6ff"/>
+              <path d="M26 86h12" stroke="#ceff6a" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <span class="hero-spark hero-spark-one"></span>
+            <span class="hero-spark hero-spark-two"></span>
+            <span class="hero-spark hero-spark-three"></span>
+          </div>
+          <div class="hero-hud">
+            <div><span>Onda</span><strong>03</strong></div>
+            <div class="hero-hud-right"><span>Punteggio</span><strong>2 500</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="game" aria-labelledby="game-title">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <p class="kicker">Dentro la battaglia</p>
+            <h2 class="section-title" id="game-title">Quattro momenti di gioco</h2>
+          </div>
+          <p class="section-lede">Ogni ondata cambia il ritmo: asteroidi, UFO e boss si aggiungono alla battaglia.</p>
+        </div>
+
+        <div class="shots" role="group" aria-label="Momenti di gioco di Battlespace Retro" tabindex="0">
+          <figure class="shot">
+            <div class="shot-art shot-art-cyan" role="img" aria-label="L'astronave attraversa una tempesta di asteroidi in un settore blu">
+              <div class="shot-hud">
+                <span>Onda 03<strong>Tempesta di asteroidi</strong></span>
+                <span class="shot-hud-right">Punteggio<strong>18 420</strong></span>
+              </div>
+              <div class="shot-field">
+                <span class="shot-orbit"></span>
+                <span class="shot-orbit shot-orbit-two"></span>
+                <span class="shot-ship"></span>
+                <span class="shot-trail"></span>
+              </div>
+              <div class="shot-hud">
+                <span>Scudo<strong>72%</strong></span>
+                <span class="shot-hud-right">Combo<strong>×3</strong></span>
+              </div>
+            </div>
+            <figcaption class="shot-caption"><span>Tempesta di asteroidi</span><span class="shot-index">01</span></figcaption>
+          </figure>
+
+          <figure class="shot">
+            <div class="shot-art shot-art-orange" role="img" aria-label="Un UFO entra nel campo di battaglia mentre l'astronave schiva i colpi">
+              <div class="shot-hud">
+                <span>Onda 05<strong>UFO in arrivo</strong></span>
+                <span class="shot-hud-right">Punteggio<strong>31 750</strong></span>
+              </div>
+              <div class="shot-field">
+                <span class="shot-orbit"></span>
+                <span class="shot-orbit shot-orbit-two"></span>
+                <span class="shot-ship"></span>
+                <span class="shot-trail"></span>
+              </div>
+              <div class="shot-hud">
+                <span>Arma<strong>Potenziata</strong></span>
+                <span class="shot-hud-right">Rischio<strong>Alto</strong></span>
+              </div>
+            </div>
+            <figcaption class="shot-caption"><span>UFO in arrivo</span><span class="shot-index">02</span></figcaption>
+          </figure>
+
+          <figure class="shot">
+            <div class="shot-art shot-art-violet" role="img" aria-label="Il boss di fine settore appare sullo sfondo viola della galassia">
+              <div class="shot-hud">
+                <span>Onda 08<strong>Boss di settore</strong></span>
+                <span class="shot-hud-right">Punteggio<strong>42 100</strong></span>
+              </div>
+              <div class="shot-field">
+                <span class="shot-orbit"></span>
+                <span class="shot-orbit shot-orbit-two"></span>
+                <span class="shot-ship"></span>
+                <span class="shot-trail"></span>
+              </div>
+              <div class="shot-hud">
+                <span>Serie<strong>18</strong></span>
+                <span class="shot-hud-right">Energia<strong>54%</strong></span>
+              </div>
+            </div>
+            <figcaption class="shot-caption"><span>Boss di settore</span><span class="shot-index">03</span></figcaption>
+          </figure>
+
+          <figure class="shot">
+            <div class="shot-art shot-art-lime" role="img" aria-label="Un potenziamento lampeggia davanti all'astronave durante l'ultima ondata">
+              <div class="shot-hud">
+                <span>Onda 10<strong>Power-up</strong></span>
+                <span class="shot-hud-right">Punteggio<strong>57 860</strong></span>
+              </div>
+              <div class="shot-field">
+                <span class="shot-orbit"></span>
+                <span class="shot-orbit shot-orbit-two"></span>
+                <span class="shot-ship"></span>
+                <span class="shot-trail"></span>
+              </div>
+              <div class="shot-hud">
+                <span>Bonus<strong>Attivo</strong></span>
+                <span class="shot-hud-right">Record<strong>Vicino</strong></span>
+              </div>
+            </div>
+            <figcaption class="shot-caption"><span>Power-up</span><span class="shot-index">04</span></figcaption>
+          </figure>
+        </div>
+        <p class="swipe-note"><span aria-hidden="true">←</span> Scorri per vedere tutti i momenti <span aria-hidden="true">→</span></p>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <p class="kicker">Cosa trovi</p>
+            <h2 class="section-title" id="features-title">Semplice da iniziare. Difficile da lasciare.</h2>
+          </div>
+          <p class="section-lede">Comandi immediati, ondate sempre diverse e un'estetica che guarda agli arcade degli anni Ottanta.</p>
+        </div>
+
+        <ul class="feature-grid">
+          <li class="feature-card">
+            <span class="feature-num" aria-hidden="true">01</span>
+            <h3>Sparatutto a scorrimento</h3>
+            <p>Un classico shoot'em up laterale in stile retrò, costruito per il touchscreen e per partite immediate.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-num" aria-hidden="true">02</span>
+            <h3>Oltre 20 livelli</h3>
+            <p>Nemici, formazioni e schemi d'attacco diversi. Alcuni avversari generano proiettili o altre navi.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-num" aria-hidden="true">03</span>
+            <h3>Dodici tipi di armi</h3>
+            <p>Scopri una dozzina di armi e potenziamenti, oltre a navi extra. Sorvola i bonus per raccoglierli.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-num" aria-hidden="true">04</span>
+            <h3>Boss giganteschi</h3>
+            <p>Affronta grandi boss nemici, studia i loro attacchi e trova la finestra giusta per rispondere.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-num" aria-hidden="true">05</span>
+            <h3>Controlli immediati</h3>
+            <p>Tocca e trascina per muovere l'astronave. Il fuoco è automatico: pensa solo a schivare e raccogliere i bonus.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-num" aria-hidden="true">06</span>
+            <h3>Estetica retrò</h3>
+            <p>Grafica pixel, effetti sonori e musica chiptune per un'atmosfera da sala giochi anni Ottanta.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="start" aria-labelledby="start-title">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <p class="kicker">Come iniziare</p>
+            <h2 class="section-title" id="start-title">Tre passi per la prima partita</h2>
+          </div>
+          <p class="section-lede">Il download è gratuito. L'installazione richiede poco tempo.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <h3>Apri la pagina del gioco</h3>
+            <p>Tocca «Scarica su Google Play»: si aprirà la scheda di Battlespace Retro con il pulsante di installazione.</p>
+          </li>
+          <li class="step">
+            <h3>Installa da Google Play</h3>
+            <p>Conferma il download. Al termine, l'icona del gioco apparirà sulla schermata Home del telefono.</p>
+          </li>
+          <li class="step">
+            <h3>Avvia il gioco</h3>
+            <p>Tocca e trascina per muovere l'astronave. Resisti alle ondate e prova a superare il tuo punteggio.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="specs" aria-labelledby="specs-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Compatibilità</p>
+          <h2 class="section-title" id="specs-title">Requisiti di sistema</h2>
+        </div>
+
+        <div class="specs-layout">
+          <div class="spec-panel">
+            <table class="spec-table">
+              <caption class="sr-only">Caratteristiche tecniche di Battlespace Retro</caption>
+              <tbody>
+                <tr><th scope="row">Versione</th><td>2.5.6</td></tr>
+                <tr><th scope="row">Dimensioni</th><td>41 MB</td></tr>
+                <tr><th scope="row">Sistema operativo</th><td>Android 4.1+</td></tr>
+                <tr><th scope="row">Lingua</th><td>Italiano</td></tr>
+                <tr><th scope="row">Classificazione per età</th><td>12+</td></tr>
+                <tr><th scope="row">Prezzo</th><td>Gratis</td></tr>
+                <tr><th scope="row">Annunci</th><td>Presenti</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <aside class="spec-aside" aria-labelledby="specs-aside-title">
+            <span class="spec-aside-label">Android · 1K+ download</span>
+            <h3 id="specs-aside-title">Un arcade retrò, zero complicazioni</h3>
+            <p>Il download è gratuito. La scheda Google Play indica gli eventuali acquisti in-app e tutte le informazioni aggiornate sul gioco.</p>
+            <a class="text-link" href="get.html">Vai al download <span aria-hidden="true">→</span></a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tight" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Domande</p>
+          <h2 class="section-title" id="faq-title">In breve</h2>
+        </div>
+
+        <div class="faq">
+          <details class="faq-item" open>
+            <summary>Su quali telefoni funziona Battlespace Retro?</summary>
+            <div class="faq-answer">
+              <p>Il gioco richiede Android 4.1 o una versione successiva. Controlla la scheda Google Play per i requisiti aggiornati e la compatibilità con il tuo dispositivo.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Come arrivano gli aggiornamenti?</summary>
+            <div class="faq-answer">
+              <p>Gli aggiornamenti vengono distribuiti tramite Google Play. Se l'aggiornamento automatico è attivo, la nuova versione si installerà senza interventi. In caso contrario, puoi avviarlo manualmente dalla pagina del gioco.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>È sicuro scaricarlo?</summary>
+            <div class="faq-answer">
+              <p>Sì. Il pulsante sul sito porta alla pagina ufficiale del gioco su Google Play. Non offriamo file APK e non chiediamo di installare da fonti esterne.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Ci sono annunci o acquisti in-app?</summary>
+            <div class="faq-answer">
+              <p>Il download è gratuito e il gioco contiene annunci. La scheda Google Play indica le eventuali opzioni di acquisto in-app disponibili.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Dove posso scrivere se qualcosa non funziona?</summary>
+            <div class="faq-answer">
+              <p>Scrivi allo sviluppatore all'indirizzo <a href="mailto:permadi@permadi.com">permadi@permadi.com</a>. Indica modello del telefono, versione di Android e una breve descrizione del problema.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="download-band" aria-labelledby="download-title">
+      <div class="container">
+        <div class="download-panel">
+          <div class="download-copy">
+            <p class="kicker">Pronto alla prossima ondata?</p>
+            <h2 id="download-title">Difendi la galassia, un'ondata alla volta.</h2>
+            <p>Scarica Battlespace Retro per Android e affronta asteroidi, UFO e boss in un arcade retrò pronto a metterti alla prova.</p>
+          </div>
+          <a class="button button-primary" href="get.html">
+            <svg class="play-glyph" viewBox="0 0 20 22" aria-hidden="true" focusable="false">
+              <path d="M2 1.5v19L18.5 11z" fill="currentColor"/>
+            </svg>
+            Scarica su Google Play
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Battlespace Retro — torna alla pagina iniziale">
+            <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+              <rect x="1" y="1" width="38" height="38" rx="12" fill="#0b1524" stroke="#2b4c61"/>
+              <path d="M20 6.8l3.7 9.5L33.2 20l-9.5 3.7L20 33.2l-3.7-9.5L6.8 20l9.5-3.7z" fill="#63e6ff"/>
+              <path d="M20 13.3l2.1 4.6 4.6 2.1-4.6 2.1-2.1 4.6-2.1-4.6-4.6-2.1 4.6-2.1z" fill="#ceff6a"/>
+            </svg>
+            <span class="brand-name">BATTLESPACE <span>RETRO</span></span>
+          </a>
+          <p>Sparatutto arcade a scorrimento per Android. Un dito, una galassia e un punteggio che viene voglia di battere.</p>
+        </div>
+
+        <nav aria-labelledby="footer-nav-title">
+          <h2 class="footer-title" id="footer-nav-title">Sezioni</h2>
+          <div class="footer-links">
+            <a href="index.html#game">Il gioco</a>
+            <a href="index.html#features">Caratteristiche</a>
+            <a href="index.html#start">Come iniziare</a>
+            <a href="index.html#faq">FAQ</a>
+          </div>
+        </nav>
+
+        <nav aria-labelledby="footer-docs-title">
+          <h2 class="footer-title" id="footer-docs-title">Documenti</h2>
+          <div class="footer-links">
+            <a href="privacy.html">Informativa sulla privacy</a>
+            <a href="terms.html">Termini di utilizzo</a>
+            <a href="contacts.html">Contatti</a>
+          </div>
+        </nav>
+
+        <div>
+          <h2 class="footer-title">Supporto</h2>
+          <div class="footer-links">
+            <a href="mailto:permadi@permadi.com">permadi@permadi.com</a>
+            <a href="get.html">Pagina di download</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">© <span data-year>2026</span> Permadi Mobile. Tutti i diritti riservati.</p>
+        <p class="disclaimer">Battlespace Retro è un gioco di Permadi Mobile. Google Play è un marchio di Google LLC. Questa pagina è dedicata al gioco e non è una risorsa ufficiale di Google.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

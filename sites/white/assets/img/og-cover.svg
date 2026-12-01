@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Battlespace Retro — sparatutto arcade per Android</title>
+  <desc id="desc">Copertina scura con una galassia, un'astronave e il titolo del gioco.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050912"/>
+      <stop offset="0.58" stop-color="#071321"/>
+      <stop offset="1" stop-color="#0a1b28"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#63e6ff"/>
+      <stop offset="0.5" stop-color="#b9f7ff"/>
+      <stop offset="1" stop-color="#ceff6a"/>
+    </linearGradient>
+    <linearGradient id="ship" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f7ff"/>
+      <stop offset="0.55" stop-color="#9cefff"/>
+      <stop offset="1" stop-color="#ceff6a"/>
+    </linearGradient>
+    <radialGradient id="planet" cx="34%" cy="28%" r="72%">
+      <stop offset="0" stop-color="#c6faff"/>
+      <stop offset="0.12" stop-color="#57dff3"/>
+      <stop offset="0.34" stop-color="#177b9c"/>
+      <stop offset="0.68" stop-color="#0a3248"/>
+      <stop offset="1" stop-color="#06111c"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#63e6ff" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#63e6ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="shipGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#9fb9d6" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)" opacity="0.65"/>
+  <ellipse cx="955" cy="300" rx="330" ry="300" fill="url(#glow)"/>
+
+  <g fill="#d8f6ff" opacity="0.7">
+    <circle cx="90" cy="92" r="2"/>
+    <circle cx="184" cy="155" r="1.5"/>
+    <circle cx="295" cy="74" r="1.5"/>
+    <circle cx="381" cy="125" r="2"/>
+    <circle cx="520" cy="66" r="1.5"/>
+    <circle cx="641" cy="107" r="1.5"/>
+    <circle cx="747" cy="64" r="2"/>
+    <circle cx="833" cy="140" r="1.5"/>
+    <circle cx="1110" cy="106" r="2"/>
+    <circle cx="1051" cy="512" r="1.5"/>
+    <circle cx="710" cy="553" r="1.5"/>
+    <circle cx="438" cy="510" r="2"/>
+    <circle cx="148" cy="531" r="1.5"/>
+    <circle cx="1119" cy="405" r="1.5"/>
+  </g>
+
+  <g transform="translate(944 300)">
+    <ellipse rx="214" ry="86" fill="none" stroke="#63e6ff" stroke-opacity="0.28" stroke-width="1.4" transform="rotate(-22)"/>
+    <ellipse rx="264" ry="110" fill="none" stroke="#ceff6a" stroke-opacity="0.16" stroke-width="1.2" transform="rotate(24)"/>
+    <ellipse rx="174" ry="66" fill="none" stroke="#9a86ff" stroke-opacity="0.22" stroke-width="1" transform="rotate(8)"/>
+    <circle r="126" fill="url(#planet)"/>
+    <ellipse cx="-30" cy="38" rx="96" ry="15" fill="#04101a" opacity="0.42" transform="rotate(-12)"/>
+    <ellipse cx="-41" cy="-33" rx="30" ry="16" fill="#ffffff" opacity="0.15" transform="rotate(-28)"/>
+    <circle r="154" fill="none" stroke="#63e6ff" stroke-opacity="0.16"/>
+    <circle cx="137" cy="-79" r="7" fill="#ceff6a" filter="url(#shipGlow)"/>
+  </g>
+
+  <g transform="translate(1056 168) rotate(17)">
+    <path d="M0 -44L32 38L11 27V51H-11V27L-32 38Z" fill="url(#ship)" stroke="#eaffc7" stroke-width="1.6" stroke-linejoin="round" filter="url(#shipGlow)"/>
+    <path d="M0 -23l11 46-11-5-11 5z" fill="#071321" opacity="0.82"/>
+    <circle cy="19" r="3.2" fill="#63e6ff"/>
+  </g>
+
+  <g fill="none" stroke="#63e6ff">
+    <path d="M80 191v-16h16" stroke-opacity="0.45"/>
+    <path d="M532 191v-16h-16" stroke-opacity="0.25"/>
+  </g>
+
+  <text x="80" y="124" fill="#63e6ff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="4">SPARATUTTO ARCADE A SCORRIMENTO</text>
+
+  <text x="76" y="335" fill="#f4f7ff" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="900" letter-spacing="-5">BATTLESPACE</text>
+  <text x="76" y="455" fill="url(#accent)" font-family="Arial, Helvetica, sans-serif" font-size="132" font-weight="900" letter-spacing="-5">RETRO</text>
+
+  <text x="82" y="506" fill="#aab6cc" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400">Un dito. Una galassia. Un nuovo record.</text>
+
+  <g transform="translate(82 548)">
+    <rect width="168" height="42" rx="21" fill="#ceff6a"/>
+    <path d="M24 10v22l18-11z" fill="#071008"/>
+    <text x="51" y="27" fill="#071008" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="0.4">GOOGLE PLAY</text>
+  </g>
+  <text x="274" y="576" fill="#aab6cc" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1.3">ANDROID 4.1+   ·   41 MB   ·   12+</text>
+
+  <path d="M80 214h1040" stroke="#a7bbe0" stroke-opacity="0.16"/>
+</svg>
