@@ -1,4 +1,4 @@
-name = "test110"
+name = "tt-wb-1"
 main = "src/worker.js"
 compatibility_date = "2025-06-01"
 workers_dev = true
@@ -70,10 +70,10 @@ ADMIN_TOKEN = "vpDzuv0j3ghBY4bJSk86rocV8JoatUp4KxRD"
 # KV: настройки с /__admin и sticky по IP.
 [[kv_namespaces]]
 binding = "KV"
-id = "6b08fa178a58401ba06a8e8ceefb20ba"
+id = "4e41f0945ec149b9b7a14181fee3a0aa"
 
 # D1: статистика.
 [[d1_databases]]
 binding = "DB"
-database_name = "cloak-stats"
-database_id = "7474fcba-57ff-428e-bcf9-674fe61680af"
+database_name = "tt-wb-1"
+database_id = "790c2434-bfa4-4855-bc7f-5c185be124a6"
