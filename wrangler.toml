@@ -1,0 +1,79 @@
+name = "test110"
+main = "src/worker.js"
+compatibility_date = "2025-06-01"
+workers_dev = true
+
+# Статика: всё содержимое ./dist уезжает в Cloudflare как ассеты.
+# run_worker_first = true — воркер выполняется ДО выдачи статики,
+# иначе бот получит чёрную страницу и вся схема не работает.
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+run_worker_first = true
+
+[vars]
+# Значения по умолчанию. Меняются на лету через /__admin (нужен KV),
+# либо здесь — тогда нужен редеплой.
+WHITE_DIR = "/_w9kf4jd8s2kf9s0d3j2k1"
+
+# Пускаем на чёрный только эти страны (ISO-2). Пусто = все.
+ALLOW_COUNTRIES = "IT"
+
+# Пускаем на чёрный только эти устройства: android, ios, desktop, mobile, unknown.
+# Пусто = любые.
+ALLOW_DEVICES = "android"
+
+# Порог бота: чем меньше, тем агрессивнее считаем ботом.
+BOT_THRESHOLD = "4"
+
+# Уровень защиты: weak | normal | strong
+#   weak   — только User-Agent (минимум ложных срабатываний)
+#   normal — UA + датацентры + заголовки
+#   strong — плюс обязательные признаки навигации (sec-fetch-*, accept-encoding, TLS)
+PROTECTION = "normal"
+
+# Минимальная версия Android для чёрной версии. 0 = не фильтровать.
+# 10 отсекает только Android 9 и ниже: у них версия в UA настоящая.
+# У 10+ Chrome её замораживает, поэтому такие проходят по правилу ANDROID_UNKNOWN.
+MIN_ANDROID = "10"
+
+# Что делать, если версию Android определить не удалось: pass | white.
+# Chrome 110+ замораживает версию в UA, поэтому у большинства её нет в первом запросе.
+ANDROID_UNKNOWN = "pass"
+
+# IP, которые всегда видят чёрную в обход всех фильтров. Через запятую.
+# Удобнее добавлять кнопкой «Добавить мой IP» в /__admin.
+ALLOW_IPS = ""
+
+# Сколько дней хранить журнал событий (1..90). Старше — удаляется автоматически.
+HISTORY_DAYS = "7"
+
+# Ключ в ссылке: без него посетитель уходит на белую.
+# Пример: KEY_PARAM = "utm_term", KEY_VALUE = "81" -> пускает ?utm_term=81
+# Пусто — проверка выключена.
+KEY_PARAM = ""
+KEY_VALUE = ""
+
+# Блокировать датацентры целиком: on — весь хостинг и VPN уходит на белую,
+# off — только штраф к score. Себя добавляй в ALLOW_IPS.
+DC_BLOCK = "on"
+
+# Режим работы:
+#   auto  — работают фильтры (обычный режим)
+#   white — все получают белую версию (режим прохождения модерации)
+#   black — все получают чёрную (только для проверки лендинга!)
+MODE = "auto"
+
+# Значение продублировано из дашборда, иначе следующий git push его сотрёт.
+ADMIN_TOKEN = "vpDzuv0j3ghBY4bJSk86rocV8JoatUp4KxRD"
+
+# KV: настройки с /__admin и sticky по IP.
+[[kv_namespaces]]
+binding = "KV"
+id = "6b08fa178a58401ba06a8e8ceefb20ba"
+
+# D1: статистика.
+[[d1_databases]]
+binding = "DB"
+database_name = "cloak-stats"
+database_id = "7474fcba-57ff-428e-bcf9-674fe61680af"

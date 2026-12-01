@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en" data-page="landing">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok 18+ APK v1.7.3 — Android</title>
+    <meta name="description" content="TikTok 18+ APK v1.7.3 for Android: 18+ content, 4K player, background audio and no ads. Download the APK and follow the install steps.">
+    <link rel="icon" type="image/png" href="images/icon.png">
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/vendor/font-awesome/css/all.min.css">
+    
+     <link rel="stylesheet" href="css/styles.css">
+    <style>
+        /* ---------- global dark (minimal, rest in your styles.css) ---------- */
+        body {
+            background-color: #0a0c0f;
+            color: #e0e0e0;
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(145deg, #0f1217 0%, #1b232c 100%);
+            color: white;
+        }
+        .btn-download {
+            background-color: #c0123b;
+            color: white;
+            border-radius: 60px;
+            padding: 14px 38px;
+            font-weight: 600;
+            border: none;
+            transition: 0.2s;
+            box-shadow: 0 8px 16px rgba(180, 0, 50, 0.3);
+            cursor: pointer;
+            display: inline-block;
+            text-decoration: none;
+        }
+        .btn-download:hover {
+            background-color: #a00f32;
+            transform: scale(1.02);
+            color: white;
+        }
+        .feature-icon {
+            width: 64px;
+            height: 64px;
+            background: #c0123b;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+        .pros-icon { color: #2db86b; margin-right: 12px; }
+        .cons-icon { color: #e05a6f; margin-right: 12px; }
+        .align-items-center {
+            display: flex;
+            flex-direction: column-reverse;
+        }
+        /* ----- screenshot carousel ----- */
+        .screenshot-carousel {
+            background: #121a22;
+            border-radius: 36px;
+            padding: 2rem 1rem;
+            border: 1px solid #2c3b4a;
+            margin-top: 1.5rem;
+        }
+        .carousel-image-wrapper {
+            max-width: 300px;
+            margin: 0 auto;
+            border-radius: 36px;
+            overflow: hidden;
+            box-shadow: 0 20px 30px -10px black;
+        }
+        .carousel-image-wrapper img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .carousel-control-prev, .carousel-control-next {
+            filter: invert(1);
+            opacity: 0.7;
+        }
+        .carousel-indicators {
+            margin-bottom: -1.5rem;
+        }
+        .carousel-indicators [data-bs-target] {
+            background-color: #c0123b;
+        }
+
+        /* instruction card (dark, english) */
+        .instruction-card {
+            max-width: 1000px;
+            margin: 2rem auto 0;
+            background: #16202d;
+            border-radius: 48px;
+            box-shadow: 0 30px 60px -20px #000000d0, 0 0 0 1px #2e4055 inset;
+            padding: 2rem 2rem 2.5rem;
+            border: 1px solid #253441;
+        }
+        .instruction-header .android-badge {
+            background: #2b4f3b;
+            color: #c0f2d0;
+            padding: 0.4rem 1rem;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 6px 14px #1f4b2f80;
+        }
+        .instruction-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #ffffff, #dcb0c0);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .steps-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            margin: 2.5rem 0 2rem;
+        }
+        .step-item {
+            background: #1f2b39;
+            border-radius: 28px;
+            padding: 1.2rem 1.8rem 1.2rem 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.2rem;
+            box-shadow: 0 8px 18px -6px #00000080;
+            border: 1px solid #314c66;
+        }
+        .step-number {
+            width: 48px;
+            height: 48px;
+            background: #29394f;
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #ff9bb0;
+            flex-shrink: 0;
+        }
+        .step-content { flex: 1; }
+        .step-title {
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: #ffffff;
+        }
+        .step-desc { color: #b2c9e5; font-size: 0.98rem; }
+        .step-icon { font-size: 1.6rem; color: #ff889f; width: 40px; text-align: center; }
+        .warning-note {
+            background: #2f281c;
+            border-left: 6px solid #f6b83e;
+            border-radius: 24px;
+            padding: 1.2rem 1.8rem;
+            margin: 2rem 0 1.8rem;
+            display: flex;
+            gap: 1rem;
+        }
+        .warning-note i { font-size: 1.8rem; color: #f6b83e; }
+        .toggle-demo-left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .toggle-demo {
+            background: #10161f;
+            border-radius: 36px;
+            padding: 1.5rem 2rem;
+            margin-top: 2rem;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            border: 1px solid #4f5b7e;
+            justify-content: center;
+        }
+        .toggle-switch {
+            width: 60px; height: 30px; background: #38405f; border-radius: 40px;
+            display: flex; align-items: center; padding: 3px;
+        }
+        .toggle-switch-circle {
+            width: 24px; height: 24px; background: #a5b4e0; border-radius: 50%;
+            transition: 0.2s;
+        }
+        .toggle-active .toggle-switch-circle { transform: translateX(30px); background: #6cdb8c; }
+        .demo-small {
+            background: #1f293d; padding: 0.3rem 1rem; border-radius: 40px; color: #b0c2ff;
+        }
+        .footnote {
+            font-size: 0.9rem; color: #95a9cc; margin-top: 2rem; text-align: center;
+            border-top: 2px dashed #2d4057; padding-top: 1.5rem;
+        }
+        @media (max-width: 550px) {
+            .instruction-card { padding: 1.5rem; }
+            .instruction-title { font-size: 1.8rem; }
+        }
+    </style>
+    <script src="js/config.js?v=20261128b"></script>
+    <script src="js/pixel.js?v=20261128b"></script>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark py-2" style="background: #0a0e12;">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-light" href="#"><i class="bi bi-tiktok me-2 text-danger"></i>Pro<span class="text-danger">TikTok</span>18+</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDark">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDark">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#screens">Screens</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#video">Video</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero-gradient py-5 border-bottom border-secondary border-opacity-10">
+        <div class="container py-3">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-7" style="padding: 0 30px;">
+                    <span class="badge bg-danger px-3 py-2 mb-3 fs-6">🔥 v1.7.3 – 2026 EDITION</span>
+                    <h1 class="display-4 fw-bold mb-3">TikTok 18+ <span style="color:#dc143c;">APK</span></h1>
+                    <p class="lead fs-3" style="color:#cfdeff;">Adult-oriented version with exclusive content, no ads, 4K player, and background audio.</p>
+                    <div class="d-flex flex-wrap gap-3 mt-4">
+                        
+                        <a href="get.html" class="btn btn-download btn-lg" id="downloadBtn" data-download="hero"><i class="bi bi-cloud-arrow-down-fill me-2"></i>Download APK v1.7.3</a>
+                        <a href="#screens" class="screens btn btn-outline-light btn-lg rounded-pill px-4"><i class="bi bi-images me-2"></i>View screens</a>
+                    </div>
+                    <div class="mt-4 small text-secondary">
+                        <i class="bi bi-shield-check text-warning me-1"></i> verified 18+ · size 8.3 MB · updated 2026-03-10
+                    </div>
+                </div>
+                <div class="col-lg-5 text-center">
+                    <img src="images/icon.webp" alt="TikTok 18+ hero" class="img-fluid rounded-4" style="max-height: 300px;">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5">
+
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-8">
+                <div class="card border-0 shadow-lg" style="background: #131b23 !important;">
+                    <div class="card-body p-4">
+                        <h5 class="card-title text-center text-light mb-4"><i class="bi bi-info-circle me-2 text-danger"></i>App details</h5>
+                        <div class="row text-center g-2">
+                            <div class="col-sm-3 col-6"><strong>Name</strong><br>TikTok 18+</div>
+                            <div class="col-sm-3 col-6"><strong>Version</strong><br>v1.7.3</div>
+                            <div class="col-sm-3 col-6"><strong>Size</strong><br>8.31 MB</div>
+                            <div class="col-sm-3 col-6"><strong>Updated</strong><br>03/2026</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section id="features" class="mb-5">
+            <h2 class="text-center mb-5 fw-bold"><span class="border-bottom border-danger pb-2">Core features</span></h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 text-center p-4 border-0" style="background: #121a22;">
+                        <div class="feature-icon mx-auto"><i class="bi bi-unlock"></i></div>
+                        <h5 class="text-light">18+ unrestricted</h5>
+                        <p class="text-secondary">Watch & upload adult content, no region blocks. Full access to mature feeds.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 text-center p-4 border-0" style="background: #121a22;">
+                        <div class="feature-icon mx-auto"><i class="bi bi-film"></i></div>
+                        <h5 class="text-light">4K / HD player</h5>
+                        <p class="text-secondary">Stream up to 4K resolution, adaptive bitrate, hardware accelerated.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 text-center p-4 border-0" style="background: #121a22;">
+                        <div class="feature-icon mx-auto"><i class="bi bi-magic"></i></div>
+                        <h5 class="text-light">Pro video editor</h5>
+                        <p class="text-secondary">Advanced filters, stickers, slow-mo, green screen – exclusive to this mod.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="row mb-5 g-4">
+            <div class="col-md-6">
+                <div class="card border-0 bg-success bg-opacity-10 h-100" style="background: #10221b !important;">
+                    <div class="card-header bg-success text-white border-0 fw-bold"><i class="bi bi-check-circle-fill me-2"></i>Advantages</div>
+                    <div class="card-body">
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-check-circle-fill pros-icon"></i> Unlock 18+ & exclusive content</li>
+                            <li><i class="bi bi-check-circle-fill pros-icon"></i> Completely ad‑free experience</li>
+                            <li><i class="bi bi-check-circle-fill pros-icon"></i> Save videos directly to device</li>
+                            <li><i class="bi bi-check-circle-fill pros-icon"></i> Background audio play</li>
+                            <li><i class="bi bi-check-circle-fill pros-icon"></i> No login required to browse</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card border-0 bg-danger bg-opacity-10 h-100" style="background: #26161b !important;">
+                    <div class="card-header bg-danger text-white border-0 fw-bold"><i class="bi bi-exclamation-triangle-fill me-2"></i>Disadvantages</div>
+                    <div class="card-body">
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-x-circle-fill cons-icon"></i> Not on official stores (APK only)</li>
+                            <li><i class="bi bi-x-circle-fill cons-icon"></i> Manual updates required</li>
+                            <li><i class="bi bi-x-circle-fill cons-icon"></i> Security: sideload only from trusted sources</li>
+                            <li><i class="bi bi-x-circle-fill cons-icon"></i> May violate TikTok ToS</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+        <section id="screens" class="mb-5">
+            <h2 class="section-title text-center mb-4"><i class="bi bi-images me-2 text-danger"></i>Screenshots</h2>
+            <div class="screenshot-carousel">
+                <div id="screenshotCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#screenshotCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#screenshotCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#screenshotCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#screenshotCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                        <button type="button" data-bs-target="#screenshotCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="carousel-image-wrapper">
+                                <img src="images/1.jpg" class="d-block w-100" alt="Screenshot 1">
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="carousel-image-wrapper">
+                                <img src="images/2.jpg" class="d-block w-100" alt="Screenshot 2">
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="carousel-image-wrapper">
+                                <img src="images/3.jpg" class="d-block w-100" alt="Screenshot 3">
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="carousel-image-wrapper">
+                                <img src="images/4.jpg" class="d-block w-100" alt="Screenshot 4">
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="carousel-image-wrapper">
+                                <img src="images/5.jpg" class="d-block w-100" alt="Screenshot 5">
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#screenshotCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#screenshotCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="video" class="mb-5">
+            <h2 class="section-title"><i class="bi bi-play-circle"></i>Live Previews</h2>
+            <div class="video-grid">
+                <div class="mockup-card">
+                    <div class="phone-mockup">
+                        <div class="mockup-screen">
+                            <video loop muted playsinline autoplay controls preload="metadata" poster="images/poster-1.jpg">
+                                <source src="media/1.mp4" type="video/mp4">
+                            </video>
+                            
+                            <div class="mockup-overlay">
+                                <div class="mockup-user">
+                                    <a href="#" class="mockup-username">@mia.dreams</a>
+                                    <p class="mockup-description">Description goes here</p>
+                                    <div class="mockup-hashtags">#hashtags #music #dance</div>
+                                    <span class="mockup-translation">See translation</span>
+                                </div>
+
+                                <div class="mockup-actions">
+                                    <button class="mockup-action-btn like-btn" data-id="1">
+                                        <span class="mockup-action-icon"><i class="fa-regular fa-heart"></i></span>
+                                        <span class="mockup-action-count like-count" id="likeCount1">15K</span>
+                                    </button>
+                                    
+                                    <button class="mockup-action-btn">
+                                        <span class="mockup-action-icon"><i class="fa-regular fa-comment"></i></span>
+                                        <span class="mockup-action-count">2.5K</span>
+                                    </button>
+                                    
+                                    <button class="mockup-action-btn">
+                                        <span class="mockup-action-icon"><i class="fa-regular fa-paper-plane"></i></span>
+                                        <span class="mockup-action-count"></span>
+                                    </button>
+                                </div>
+
+                                <div class="mockup-sound">
+                                    <div class="mockup-sound-info">
+                                        <span class="sound-icon">🔊</span>
+                                        <span class="sound-text">J3 Original sound</span>
+                                    </div>
+                                    <button class="mockup-mute-btn mute-btn" data-video="0">Mute</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mockup-card">
+                    <div class="phone-mockup">
+                        <div class="mockup-screen">
+                            <video loop muted playsinline autoplay controls preload="metadata" poster="images/poster-2.jpg">
+                                <source src="media/2.mp4" type="video/mp4">
+                            </video>
+                            
+                            <div class="mockup-overlay">
+                                <div class="mockup-user">
+                                    <a href="#" class="mockup-username">@james_21</a>
+                                    <p class="mockup-description">Evening vibes 🔥</p>
+                                    <div class="mockup-hashtags">#night #music #relax</div>
+                                    <span class="mockup-translation">See translation</span>
+                                </div>
+
+                                <div class="mockup-actions">
+                                    <button class="mockup-action-btn like-btn" data-id="2">
+                                        <span class="mockup-action-icon"><i class="fa-regular fa-heart"></i></span>
+                                        <span class="mockup-action-count like-count" id="likeCount2">8.2K</span>
+                                    </button>
+                                    
+                                    <button class="mockup-action-btn">
+                                        <span class="mockup-action-icon"><i class="fa-regular fa-comment"></i></span>
+                                        <span class="mockup-action-count">1.1K</span>
+                                    </button>
+                                    
+                                    <button class="mockup-action-btn">
+                                        <span class="mockup-action-icon"><i class="fa-regular fa-paper-plane"></i></span>
+                                        <span class="mockup-action-count"></span>
+                                    </button>
+                                </div>
+
+                                <div class="mockup-sound">
+                                    <div class="mockup-sound-info">
+                                        <span class="sound-icon">🔊</span>
+                                        <span class="sound-text">Night vibes - remix</span>
+                                    </div>
+                                    <button class="mockup-mute-btn mute-btn" data-video="1">Mute</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mockup-card">
+                    <div class="phone-mockup">
+                        <div class="mockup-screen">
+                            <video loop muted playsinline autoplay controls preload="metadata" poster="images/poster-3.jpg">
+                                <source src="media/3.mp4" type="video/mp4">
+                            </video>
+                            
+                            <div class="mockup-overlay">
+                                <div class="mockup-user">
+                                    <a href="#" class="mockup-username">@luna.official</a>
+                                    <p class="mockup-description">New dance challenge</p>
+                                    <div class="mockup-hashtags">#dance #challenge #trending</div>
+                                    <span class="mockup-translation">See translation</span>
+                                </div>
+
+                                <div class="mockup-actions">
+                                    <button class="mockup-action-btn like-btn" data-id="3">
+                                        <span class="mockup-action-icon"><i class="fa-regular fa-heart"></i></span>
+                                        <span class="mockup-action-count like-count" id="likeCount3">24K</span>
+                                    </button>
+                                    
+                                    <button class="mockup-action-btn">
+                                        <span class="mockup-action-icon"><i class="fa-regular fa-comment"></i></span>
+                                        <span class="mockup-action-count">3.8K</span>
+                                    </button>
+                                    
+                                    <button class="mockup-action-btn">
+                                        <span class="mockup-action-icon"><i class="fa-regular fa-paper-plane"></i></span>
+                                        <span class="mockup-action-count"></span>
+                                    </button>
+                                </div>
+
+                                <div class="mockup-sound">
+                                    <div class="mockup-sound-info">
+                                        <span class="sound-icon">🔊</span>
+                                        <span class="sound-text">Dance challenge 2026</span>
+                                    </div>
+                                    <button class="mockup-mute-btn mute-btn" data-video="2">Mute</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="text-center mt-5">
+                <a href="get.html" class="btn btn-download btn-lg" id="downloadBtn2" data-download="middle"><i class="bi bi-cloud-arrow-down-fill me-2"></i>Download APK v1.7.3</a>
+            </div>
+        </section>
+
+        <h2 class="text-center mb-4 fw-bold">vs official TikTok</h2>
+        <div class="table-responsive mb-5">
+            <table class="table table-bordered table-hover align-middle comparison-table">
+                <thead><tr><th>Feature</th><th>Official TikTok</th><th>TikTok 18+ v1.7.3</th></tr></thead>
+                <tbody>
+                    <tr><td>18+ content</td><td>❌ forbidden</td><td class="text-success fw-bold">✅ allowed</td></tr>
+                    <tr><td>Ads</td><td>✅ yes (frequent)</td><td class="text-success fw-bold">❌ none</td></tr>
+                    <tr><td>Download videos</td><td>⚠️ watermarked / limited</td><td class="text-success fw-bold">✅ full HD no watermark</td></tr>
+                    <tr><td>Background play</td><td>❌ no</td><td class="text-success fw-bold">✅ yes (audio)</td></tr>
+                    <tr><td>Registration</td><td>✅ required</td><td class="text-success fw-bold">❌ optional</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <section id="faq" class="faq-section">
+            <h2 class="text-center mb-4 text-light">Frequently asked questions</h2>
+            <div class="accordion" id="faqAccordionDark">
+                <div class="accordion-item">
+                    <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1Dark">Is TikTok 18+ safe?</button></h2>
+                    <div id="faq1Dark" class="accordion-collapse collapse show" data-bs-parent="#faqAccordionDark">
+                        <div class="accordion-body">If downloaded from a trusted source like this site, yes. We verify APK integrity. However content is strictly for adults 18+.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2Dark">Why not on Google Play?</button></h2>
+                    <div id="faq2Dark" class="accordion-collapse collapse" data-bs-parent="#faqAccordionDark">
+                        <div class="accordion-body">Google Play restricts explicit 18+ apps, so it's distributed as APK outside Play Store.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3Dark">How to update?</button></h2>
+                    <div id="faq3Dark" class="accordion-collapse collapse" data-bs-parent="#faqAccordionDark">
+                        <div class="accordion-body">Updates are manual. Download the latest APK and install over existing app (data is preserved).</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <div class="instruction-card mt-5" id="instructionCard">
+            <div class="instruction-header mb-3">
+                <span class="android-badge"><i class="fab fa-android"></i> Android 11+ · universal</span>
+            </div>
+            <h2 class="instruction-title">How to install APK</h2>
+            <div class="subhead" style="color: #a0b6d0; margin-bottom: 2rem;">
+                <i class="fas fa-check-circle" style="color: #dc143c;"></i> Simple steps for any Android device
+            </div>
+            <div class="steps-grid">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <i class="fas fa-download step-icon"></i>
+                    <div class="step-content">
+                        <div class="step-title">Download the APK file</div>
+                        <div class="step-desc">Use any browser (Chrome, Firefox). After download, tap the notification or open your Downloads folder.</div>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <i class="fas fa-shield-alt step-icon"></i>
+                    <div class="step-content">
+                        <div class="step-title">Allow install from unknown sources</div>
+                        <div class="step-desc">When you tap the APK, Android may ask permission. Tap <strong>Settings</strong> → allow from this source (your browser or file manager).</div>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <i class="fas fa-fingerprint step-icon"></i>
+                    <div class="step-content">
+                        <div class="step-title">Confirm if prompted</div>
+                        <div class="step-desc">Some devices ask for PIN / fingerprint for security. Verify to continue.</div>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">4</div>
+                    <i class="fas fa-rocket step-icon"></i>
+                    <div class="step-content">
+                        <div class="step-title">Press Install</div>
+                        <div class="step-desc">Review permissions and tap "Install". After completion choose Open or Done.</div>
+                    </div>
+                </div>
+            </div>
+            <div class="warning-note">
+                <i class="fas fa-lightbulb"></i>
+                <div>
+                    <p style="font-weight: 700;">🔐 Security tip (Android)</p>
+                    <p>If permission is not requested, manually go to <strong>Settings → Security → Install unknown apps</strong> and enable for your browser / file manager.</p>
+                </div>
+            </div>
+            <div class="toggle-demo">
+                <div class="toggle-demo-left">
+                    <div class="toggle-switch toggle-active"><div class="toggle-switch-circle"></div></div>
+                    <div class="toggle-demo-text"><i class="fas fa-check-circle" style="color:#6cdb8c;"></i>  Chrome allowed</div>
+                </div>
+                <div class="demo-small"><i class="fas fa-cog"></i> Settings → Apps → special access</div>
+            </div>
+            <div class="footnote">
+                <i class="fas fa-shield-halved"></i> Download APK only from trusted sources. Google Play Protect scans apps.
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="bg-black text-white-50 py-5 mt-5 border-top border-secondary">
+        <div class="container text-center">
+            <p class="mb-1 fs-5">© 2026 TikTok 18+ APK v1.7.3 · independent fan site</p>
+            <p class="small">Not affiliated with TikTok Inc. or ByteDance. 18+ only.</p>
+            <div class="d-flex justify-content-center gap-4 mt-3">
+                <i class="bi bi-tiktok" style="font-size: 1.5rem;"></i>
+                <i class="bi bi-android2" style="font-size: 1.5rem;"></i>
+            </div>
+            <p><i class="bi bi-shield-lock-fill" style="color:#dc143c;"></i></p>
+        </div>
+    </footer>
+
+    <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        
+        document.querySelectorAll('.like-btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                const icon = this.querySelector('i');
+                const countSpan = this.querySelector('.like-count');
+                let currentCount = parseInt(countSpan.textContent.replace('K', '')) * 1000;
+                const isLiked = this.classList.contains('liked');
+                
+                if (!isLiked) {
+                    icon.className = 'fa-solid fa-heart';
+                    this.classList.add('liked');
+                    currentCount += 1;
+                } else {
+                    icon.className = 'fa-regular fa-heart';
+                    this.classList.remove('liked');
+                    currentCount -= 1;
+                }
+                
+                if (currentCount >= 1000) {
+                    countSpan.textContent = (currentCount / 1000).toFixed(1) + 'K';
+                } else {
+                    countSpan.textContent = currentCount;
+                }
+            });
+        });
+        
+        document.querySelectorAll('.mute-btn').forEach((btn, index) => {
+            const video = document.querySelectorAll('.mockup-screen video')[index];
+            if (!video) return;
+            btn.addEventListener('click', function() {
+                video.muted = !video.muted;
+                const soundIcon = this.closest('.mockup-sound').querySelector('.sound-icon');
+                if (video.muted) {
+                    this.textContent = 'Mute';
+                    if (soundIcon) soundIcon.textContent = '🔇';
+                } else {
+                    this.textContent = 'Unmute';
+                    if (soundIcon) soundIcon.textContent = '🔊';
+                }
+            });
+        });
+
+        function startMockupVideos() {
+            document.querySelectorAll('.mockup-screen video').forEach(function(video) {
+                video.muted = true;
+                video.loop = true;
+
+                function tryPlay() {
+                    var playPromise = video.play();
+                    if (playPromise && playPromise.catch) playPromise.catch(function() {});
+                }
+
+                tryPlay();
+                if (video.readyState < 2) video.addEventListener('loadeddata', tryPlay, { once: true });
+                document.body.addEventListener('click', tryPlay, { once: true });
+            });
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', startMockupVideos);
+        } else {
+            startMockupVideos();
+        }
+
+    </script>
+    <script src="js/main.js?v=20261128b" defer></script>
+</body>
+</html>
